@@ -4,7 +4,7 @@
 * Silvia Morselli
 * Elena Tomaiuolo
 * Martina De Cet
-* Aurora Papotti
+* Aurora Papotti (188534)
 
 ## Links
 * [Heroku](https://sema-project-se2.herokuapp.com/)
