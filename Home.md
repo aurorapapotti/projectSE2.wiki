@@ -6,6 +6,7 @@
 * Martina De Cet
 * Aurora Papotti
 
-##Links
-* 
+## Links
+* Heroku
+* Apiary
 
