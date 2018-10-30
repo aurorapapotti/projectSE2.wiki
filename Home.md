@@ -1,7 +1,7 @@
 # Project of Software Engineering 2
 
 ## Project Group **SEMA**
-* Silvia Morselli
+* Silvia Morselli - 185783
 * Elena Tomaiuolo
 * Martina De Cet
 * Aurora Papotti - 188534
