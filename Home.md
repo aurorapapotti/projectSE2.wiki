@@ -8,5 +8,5 @@
 
 ## Links
 * Heroku
-* Apiary
+* [Apiary](https://github.com/apiaryio/polls-api/blob/master/LICENSE)
 
