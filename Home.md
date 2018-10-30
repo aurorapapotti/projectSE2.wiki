@@ -2,7 +2,7 @@
 
 ## Project Group **SEMA**
 * Silvia Morselli - 185783
-* Elena Tomaiuolo
+* Elena Tomaiuolo - 186410
 * Martina De Cet
 * Aurora Papotti - 188534
 
