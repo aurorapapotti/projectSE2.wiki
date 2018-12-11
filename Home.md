@@ -8,7 +8,7 @@
 
 ## Links
 * [Heroku](https://sema-project-se2.herokuapp.com/)
-* [Apiary](https://semaprojectse2.docs.apiary.io/#)
+* [Apiary](https://semaprojectse2.docs.apiary.io/#) versione corretta su branch MASTER
 
 ## Descrizione del sistema esami
 Il progetto riguarda un sistema per la gestione di esami.
